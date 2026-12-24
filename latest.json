@@ -1,7 +1,7 @@
 {
-  "version": "0.2.58",
-  "versionCode": 10058,
-  "buildId": "66d23d8",
+  "version": "0.2.59",
+  "versionCode": 10059,
+  "buildId": "2eceaa5",
   "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/linyue404/xingban-updates/main/xingban-latest.apk",
   "apkUrls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/linyue404/xingban-updates/main/xingban-latest.apk",
@@ -9,7 +9,7 @@
     "https://ghfast.top/https://raw.githubusercontent.com/linyue404/xingban-updates/main/xingban-latest.apk",
     "https://raw.githubusercontent.com/linyue404/xingban-updates/main/xingban-latest.apk"
   ],
-  "apkSize": 99349735,
-  "notes": "星伴 v0.2.58（构建 66d23d8）",
-  "publishedAt": "2026-12-24T12:13:05Z"
+  "apkSize": 99357759,
+  "notes": "星伴 v0.2.59（构建 2eceaa5）",
+  "publishedAt": "2026-12-24T14:32:35Z"
 }
